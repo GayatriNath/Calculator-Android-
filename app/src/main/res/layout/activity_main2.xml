@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity2"
+    android:orientation="vertical"
+    >
+    <TextView
+        android:layout_width="350dp"
+        android:layout_height="80dp"
+        android:layout_gravity="center"
+        android:hint="Result"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:id="@+id/result2"
+        android:textColor="@android:color/black"
+        android:layout_marginTop="30dp"
+        />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:orientation="horizontal"
+        >
+
+        <Button
+            android:id="@+id/sin"
+            android:layout_width="wrap_content"
+            android:layout_height="94dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginRight="5dp"
+            android:backgroundTint="@color/black"
+            android:text="sin"
+            android:textSize="20dp"/>
+
+
+        <Button
+            android:id="@+id/cos"
+            android:layout_width="wrap_content"
+            android:layout_height="94dp"
+            android:layout_marginTop="5dp"
+            android:backgroundTint="@color/black"
+            android:text="cos"
+            android:textSize="20dp" />
+
+        <Button
+            android:id="@+id/tan"
+            android:layout_width="wrap_content"
+            android:layout_height="94dp"
+            android:layout_marginRight="5dp"
+            android:layout_marginLeft="5dp"
+            android:layout_marginTop="5dp"
+            android:backgroundTint="@color/black"
+            android:text="tan"
+            android:textSize="20dp" />
+
+        <Button
+            android:id="@+id/log"
+            android:layout_width="wrap_content"
+            android:layout_height="94dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginRight="5dp"
+            android:backgroundTint="@color/black"
+            android:text="log"
+            android:textSize="20dp" />
+    </LinearLayout>
+
+    <!--second line of operators -->
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:orientation="horizontal"
+        >
+
+        <Button
+            android:id="@+id/sin"
+            android:layout_width="wrap_content"
+            android:layout_height="94dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginRight="5dp"
+            android:backgroundTint="@color/black"
+            android:text="sin"
+            android:textSize="20dp"/>
+
+
+        <Button
+            android:id="@+id/cos"
+            android:layout_width="wrap_content"
+            android:layout_height="94dp"
+            android:layout_marginTop="5dp"
+            android:backgroundTint="@color/black"
+            android:text="cos"
+            android:textSize="20dp" />
+
+        <Button
+            android:id="@+id/tan"
+            android:layout_width="wrap_content"
+            android:layout_height="94dp"
+            android:layout_marginRight="5dp"
+            android:layout_marginLeft="5dp"
+            android:layout_marginTop="5dp"
+            android:backgroundTint="@color/black"
+            android:text="tan"
+            android:textSize="20dp" />
+
+        <Button
+            android:id="@+id/log"
+            android:layout_width="wrap_content"
+            android:layout_height="94dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginRight="5dp"
+            android:backgroundTint="@color/black"
+            android:text="log"
+            android:textSize="20dp" />
+    </LinearLayout>
+
+
+    <!-- third line of operators -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:orientation="horizontal"
+        >
+
+        <Button
+            android:id="@+id/root"
+            android:layout_width="wrap_content"
+            android:layout_height="94dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginRight="5dp"
+            android:backgroundTint="@color/black"
+            android:text="√"
+            android:textSize="20dp"/>
+
+
+        <Button
+            android:id="@+id/pi"
+            android:layout_width="wrap_content"
+            android:layout_height="94dp"
+            android:layout_marginTop="5dp"
+            android:backgroundTint="@color/black"
+            android:text="π"
+            android:textSize="20dp" />
+
+        <Button
+            android:id="@+id/expo"
+            android:layout_width="wrap_content"
+            android:layout_height="94dp"
+            android:layout_marginRight="5dp"
+            android:layout_marginLeft="5dp"
+            android:layout_marginTop="5dp"
+            android:backgroundTint="@color/black"
+            android:text="e"
+            android:textSize="20dp" />
+
+        <Button
+            android:id="@+id/ln"
+            android:layout_width="wrap_content"
+            android:layout_height="94dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginRight="5dp"
+            android:backgroundTint="@color/black"
+            android:text="ln"
+            android:textSize="20dp" />
+    </LinearLayout>
+
+
+    <!--to go back to basic -->
+    <Button
+        android:id="@+id/basic"
+        android:layout_width="wrap_content"
+        android:layout_height="94dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginRight="5dp"
+        android:layout_marginLeft="20dp"
+        android:backgroundTint="@color/red"
+        android:text="basic"
+        android:textSize="20dp" />
+
+
+
+
+
+
+
+</LinearLayout>
